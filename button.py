@@ -24,7 +24,7 @@ class Button:
         surface.blit(text_surf, text_rect)
         
     def update(self, pos):
-        # Check if mouse is ojopver button
+        # Check if mouse is over button
         self.hover = self.rect.collidepoint(pos)
         
     def clicked(self, pos):

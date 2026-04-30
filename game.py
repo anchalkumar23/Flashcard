@@ -115,12 +115,12 @@ def game(screen):
             btn.draw(screen)
             option_btns.append(btn)
         
-        # For now, just draw the characters
+        # Update and draw characters
         player.update()
         enemy.update()
         player.draw(screen)
         enemy.draw(screen)
-
+        
         # Show feedback message if answer was given
         if answer_feedback:
             if answer_feedback == "correct":

@@ -1,4 +1,3 @@
-# player.py - Player character class
 import pygame
 from config import *
 
@@ -6,8 +5,8 @@ class Player:
     def __init__(self, x, y):
         self.x = x
         self.y = y
-        self.attacking = False
-        self.attack_frame = 0
+        self.attacking = False  # Is player currently attacking?
+        self.attack_frame = 0  # Which frame of attack animation
         
     def draw(self, surface):
         offset = 0
